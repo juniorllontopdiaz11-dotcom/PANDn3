@@ -34,6 +34,13 @@ Paths like `ref/<project>/file:line` point to the upstream repositories listed b
 
 - PDG3Android / dod3-recomp-android (includes ps3recomp): https://github.com/xGowther2102/PDG3Android
 
+## Similar projects (PS3 static recompilation to Android)
+
+- ps3recomp, the recompiler and runtime everything here builds on: https://github.com/sp00nznet/ps3recomp
+- .hack//Versus native port (Android + Windows): https://github.com/joseflores-dev/dot-hack-versus-port
+- LEGO Marvel Super Heroes Android port: https://github.com/IkehKimci/lego-marvel-ps3-android-obb
+- Sengoku Basara 4 Sumeragi port research: https://github.com/DeZer04/B4S-PS3
+
 ## Rules
 
 - This repo contains **no** game binaries, assets, keys, saves or SDK files, and never will. Bring your own legally dumped copy.

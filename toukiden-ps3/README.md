@@ -66,3 +66,12 @@ Renderer debug switches (env): `RTT_DUMP`, `RSX_TRACE`, `TEX_SAVE`, `HV_SHADER_D
   https://github.com/joseflores-dev/dot-hack-versus-port-apk. `isofs.c` is unchanged from it.
 - SDL Java glue (`apk/java/org/libsdl/app/`) is from SDL (zlib license): https://github.com/libsdl-org/SDL
 - Built by one person leading a crew of AI models: [PANDnCrew](https://github.com/juniorllontopdiaz11-dotcom/PANDnCrew).
+
+## Port another PS3 game
+
+1. Start from your own legally decrypted copy of the game; no game files are included here.
+2. Lift your decrypted EBOOT with ps3recomp (`ppu_loader.py` + `ppu_lifter.py`) and resolve its NIDs.
+3. Create the skeleton: `python3 toukiden-ps3/scripts/new_game.py --name "Game Name" --slug gamename --out mygame`
+   (optional `--package`/`--data-dir`; defaults are `com.gamename.port` and `/sdcard/gamename`).
+4. In `host/stubs.cpp`, remove or adapt the Toukiden-specific hooks and temporaries marked `Toukiden`/`TEMP`: they are this game's, not yours.
+5. Build the host with CMake + NDK (arm64), then edit the paths in `scripts/build_apk.sh` and run `bash scripts/build_apk.sh` to produce `<slug>.apk`.
