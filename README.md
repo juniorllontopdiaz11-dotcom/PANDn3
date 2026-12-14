@@ -24,6 +24,10 @@ Star it if it saves you a week of reading. PRs with corrections and new findings
 - [LOGICA_RUNTIME.md](LOGICA_RUNTIME.md): PPU/SPU static recompilation pipeline, HLE/LV2 runtime, SPU regions and native hooks.
 - [LOGICA_ANDROID.md](LOGICA_ANDROID.md): Android layer: Vulkan RSX backend, NativeActivity/JNI, gamepads, storage, performance.
 
+- [toukiden-ps3/](toukiden-ps3/): **open code** from our Toukiden 2 PS3 port to Android: a ps3recomp v0.18.0 patch (SPURS, SPU, LLE libsre, Vulkan RSX, audio, pad), the native host, the Android app and build scripts. Work in progress, status written plainly inside.
+
+Built by one person leading a crew of cheap/free AI models: see [PANDnCrew](https://github.com/juniorllontopdiaz11-dotcom/PANDnCrew). Sister repos: [PANDnV](https://github.com/juniorllontopdiaz11-dotcom/PANDnV) (PS Vita, 60 fps), [PANDn2](https://github.com/juniorllontopdiaz11-dotcom/PANDn2) (PS2), [Mitch1](https://github.com/juniorllontopdiaz11-dotcom/Mitch1) (Switch).
+
 Paths like `ref/<project>/file:line` point to the upstream repositories listed below (clone them under `ref/` to follow each citation).
 
 ## Sources (credit to their authors)
@@ -33,7 +37,7 @@ Paths like `ref/<project>/file:line` point to the upstream repositories listed b
 ## Rules
 
 - This repo contains **no** game binaries, assets, keys, saves or SDK files, and never will. Bring your own legally dumped copy.
-- Each upstream project keeps its own license; this repo only describes and cites them.
+- Each upstream project keeps its own license. `toukiden-ps3/` credits ps3recomp (MIT), the .hack//Versus Android port (MIT) and SDL (zlib).
 
 ## License
 
